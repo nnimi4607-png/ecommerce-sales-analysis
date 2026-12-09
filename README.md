@@ -1,5 +1,6 @@
 # E-Commerce Sales Analysis
 [Ecommerce_Sales_Dashboard.pbix.pdf](https://github.com/user-attachments/files/36105307/Ecommerce_Sales_Dashboard.pbix.pdf)
+![Uploading image.png…]()
 
 
 
