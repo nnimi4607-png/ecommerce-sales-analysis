@@ -1,4 +1,7 @@
 # E-Commerce Sales Analysis
+[Ecommerce_Sales_Dashboard.pbix.pdf](https://github.com/user-attachments/files/36105307/Ecommerce_Sales_Dashboard.pbix.pdf)
+
+
 
 ## Project Overview
 An end-to-end E-Commerce Sales Analysis project using Python, MySQL, SQL, and Power BI to understand sales performance, profitability, customer behaviour, and product trends.
